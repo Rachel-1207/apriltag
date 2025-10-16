@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'apriltag_detector'
+package_name = 'tag_detector'
 
 setup(
     name=package_name,
@@ -10,7 +10,7 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
-        ("share/apriltag_detector/data", ["data/test_image.png"]),
+        ("share/tag_detector/data", ["data/test_image.png"]),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -21,8 +21,10 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'apriltag_detector = apriltag_detector.apriltag_detector:main',
-            "apriltag_file = apriltag_detector.file_node:main",
+            'twod_detector = tag_detector.twod_detector:main',
+            'picture_test = tag_detector.picture_test:main',
+            'threed_detector = tag_detector.threed_detector:main',
+            'test111 = tag_detector.test111:main',
         ],
     },
 )

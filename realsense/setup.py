@@ -20,6 +20,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'camera = realsense.camera:main',
             'realsense_camera = realsense.realsense_camera:main',
         ],
     },
