@@ -40,7 +40,6 @@ def generate_launch_description():
         # 若你的節點訂閱特定 topic，可在這裡做 remap（範例）
         remappings=[
             ('/image', '/camera/camera/color/image_raw'),
-            ('/camera_info', '/camera/camera/color/camera_info'),
         ]
     )
 

@@ -25,12 +25,12 @@ BASE_DIR = Path(__file__).resolve().parent
 # ====================== 固定參數（內建預設） ======================
 
 # RealSense 影像設定
-# WIDTH = 640
-# HEIGHT = 360
-# FPS = 30
-WIDTH = 1280
-HEIGHT = 720
+WIDTH = 640
+HEIGHT = 360
 FPS = 30
+# WIDTH = 1280
+# HEIGHT = 720
+# FPS = 30
 
 
 # 需要拍幾張影像
@@ -58,7 +58,7 @@ MIN_CORNERS_PER_IMAGE = 10
 # PIC_DIR = os.path.join(OUT_ROOT, "pic")
 OUT_ROOT = str(BASE_DIR / "calib_rs")
 PIC_DIR = os.path.join(OUT_ROOT, "pic")
-INI_FILENAME = "intrinsics.ini"      # 存在 OUT_ROOT
+INI_FILENAME = "intrinsics_455.ini"      # 存在 OUT_ROOT
 
 # ArUco 檢視/輸出設定
 ARUCO_CHECK_DIR = os.path.join(OUT_ROOT, "aruco_check")  # 標註圖輸出資料夾
@@ -357,9 +357,9 @@ def calibrate_from_folder(pic_dir: str,
         resp, ch_corners, ch_ids = cv2.aruco.interpolateCornersCharuco(
             markerCorners=corners, markerIds=ids, image=gray, board=board
         )
-        print(resp)
-        print(ch_corners)
-        print(f"ArUco markers found: {len(ids)}")
+        # print(resp)
+        # print(ch_corners)
+        # print(f"ArUco markers found: {len(ids)}")
 
         # if resp is None or resp < min_corners:
         #     print(f"[Calib] Too few Charuco corners (resp={resp}, need ≥{min_corners}) -> Skip: {base}")

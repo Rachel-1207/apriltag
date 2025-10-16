@@ -21,8 +21,7 @@ from sensor_msgs.msg import Image
 from cv_bridge import CvBridge
 import configparser
 
-default_ini_path = "/workspace/src/calib_rs/intrinsics.ini"
-
+default_ini_path = "/workspace/src/calib_rs/intrinsics_455.ini"
 
 def rvec_to_rpy_deg(rvec: np.ndarray) -> tuple[float, float, float]:
     """
